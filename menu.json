@@ -1,13 +1,14 @@
 {
   "title": "Informasi Menu Hari Ini",
-  "date": "Senin, 30 November 2026",
+  "date": "Selasa, 1 Desember 2026",
   "menu": [
     "Nasi",
-    "Ikan Nila Goreng dan Kuah Kuning_PB, PK, Bumil dan Busui",
-    "Ikan Nila Fillet Goreng dan Kuah Kuning_Balita",
-    "Tempe Crispy",
-    "Tumis Sawi Putih dan Wortel",
-    "Anggur"
+    "Daging dan Kentang Rendang_PB, PK, Bumil dan Busui",
+    "Sop Sapi dan Kentang_Balita",
+    "Kacang Tanah Goreng_PB, PK, Bumil dan Busui",
+    "Tahu Goreng_Balita",
+    "Acar",
+    "Pepaya"
    
   ],
   "notice": ""
