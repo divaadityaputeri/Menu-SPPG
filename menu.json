@@ -1,14 +1,13 @@
 {
   "title": "Informasi Menu Hari Ini",
-  "date": "Rabu, 2 Desember 2026",
+  "date": "Kamis, 3 Desember 2026",
   "menu": [
     "Nasi",
-    "Ayam Penyet",
-    "Tempe Goreng",
-    "Tamis Sawi Putih dan Wortel",
-    "Melon Kuning",
-    "Sambal Hijau_PB, PK, Bumil dan Busui",
-    "Sambal Tomat_Balita"
+    "Ikan Nila Goreng dan Kuah Pesmol_PB, PK, Bumil dan Busui",
+    "Ikan Nila Fillet Goreng dan Kuah Pesmol_Balita",
+    "Tahu Goreng",
+    "Tumis Kacang Panjang dan Wortel",
+    "Pisang"
    
   ],
   "notice": ""
